@@ -299,3 +299,4 @@
 (define-read-only (get-min-votes-required)
   (var-get min-votes-required)
 )
+
