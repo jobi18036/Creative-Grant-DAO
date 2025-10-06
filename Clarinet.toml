@@ -24,6 +24,11 @@ epoch = 3.1
 path = 'contracts/Artist-Portfolio-Verification.clar'
 clarity_version = 3
 epoch = 3.1
+
+[contracts.Milestone-Dispute-Resolution]
+path = 'contracts/Milestone-Dispute-Resolution.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
