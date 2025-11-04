@@ -1,0 +1,48 @@
+[project]
+name = 'Creative-Grant-DAO'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Creative-Grant-DAO]
+path = 'contracts/Creative-Grant-DAO.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.Grant-Reputation-System]
+path = 'contracts/Grant-Reputation-System.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.Artist-Collaboration-Network]
+path = 'contracts/Artist-Collaboration-Network.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.Artist-Portfolio-Verification]
+path = 'contracts/Artist-Portfolio-Verification.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.Milestone-Dispute-Resolution]
+path = 'contracts/Milestone-Dispute-Resolution.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.Grant-Matching-Pool]
+path = 'contracts/Grant-Matching-Pool.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
